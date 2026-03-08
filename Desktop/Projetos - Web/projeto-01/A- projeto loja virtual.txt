@@ -1,0 +1,26 @@
+-- Criar banco de dados
+CREATE DATABASE livry
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_general_ci;
+
+-- Usar o banco
+USE livry;
+
+-- Tabela livros
+CREATE TABLE livros (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    titulo VARCHAR(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    autor VARCHAR(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    genero VARCHAR(50) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    capa VARCHAR(255) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- Tabela usuarios
+CREATE TABLE usuarios (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    nome VARCHAR(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    email VARCHAR(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    senha VARCHAR(255) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
